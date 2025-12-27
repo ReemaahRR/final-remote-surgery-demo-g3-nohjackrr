@@ -1,0 +1,5 @@
+# Ensure assets are served directly (bypass SPA redirect)
+/assets/*  /assets/:splat  200
+
+# SPA Fallback for everything else
+/*         /index.html     200
